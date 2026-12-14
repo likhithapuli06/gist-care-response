@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ENR-SEED-01",
+    "rollNumber": "22491A0501",
+    "fullName": "Aarav Reddy",
+    "phone": "9849011001",
+    "role": "student",
+    "department": "CSE",
+    "batchOrDesignation": "2026",
+    "trustedDeviceIds": [],
+    "memberPassToken": "6124163b21cd1f255c5db108",
+    "enrolledAt": "2026-12-14T15:02:09.021Z"
+  },
+  {
+    "id": "ENR-SEED-02",
+    "rollNumber": "22491A0502",
+    "fullName": "Priya Sharma",
+    "phone": "9849011002",
+    "role": "student",
+    "department": "CSE",
+    "batchOrDesignation": "2026",
+    "trustedDeviceIds": [],
+    "memberPassToken": "25949b3ffe5fc7bebb1d3d62",
+    "enrolledAt": "2026-12-14T15:02:09.021Z"
+  },
+  {
+    "id": "ENR-SEED-03",
+    "rollNumber": "22491A0503",
+    "fullName": "Karthik Varma",
+    "phone": "9849011003",
+    "role": "student",
+    "department": "ECE",
+    "batchOrDesignation": "2026",
+    "trustedDeviceIds": [],
+    "memberPassToken": "5bcf386bbebe41376c240109",
+    "enrolledAt": "2026-12-14T15:02:09.021Z"
+  },
+  {
+    "id": "ENR-SEED-04",
+    "rollNumber": "22491A0504",
+    "fullName": "Sneha Nair",
+    "phone": "9849011004",
+    "role": "student",
+    "department": "ECE",
+    "batchOrDesignation": "2026",
+    "trustedDeviceIds": [],
+    "memberPassToken": "d7c4eee02b09914f20fcc4ef",
+    "enrolledAt": "2026-12-14T15:02:09.021Z"
+  },
+  {
+    "id": "ENR-SEED-05",
+    "rollNumber": "22491A0505",
+    "fullName": "Rohan Naidu",
+    "phone": "9849011005",
+    "role": "student",
+    "department": "EEE",
+    "batchOrDesignation": "2026",
+    "trustedDeviceIds": [],
+    "memberPassToken": "9e5ed176a61f6b39c7272543",
+    "enrolledAt": "2026-12-14T15:02:09.021Z"
+  },
+  {
+    "id": "ENR-SEED-06",
+    "rollNumber": "22491A0506",
+    "fullName": "DivyaSri Chowdary",
+    "phone": "9849011006",
+    "role": "student",
+    "department": "AI&DS",
+    "batchOrDesignation": "2027",
+    "trustedDeviceIds": [],
+    "memberPassToken": "884ab5aabbfecd22ce6ba721",
+    "enrolledAt": "2026-12-14T15:02:09.021Z"
+  },
+  {
+    "id": "ENR-SEED-07",
+    "rollNumber": "22491A0507",
+    "fullName": "Sai Kiran Goud",
+    "phone": "9849011007",
+    "role": "student",
+    "department": "MECH",
+    "batchOrDesignation": "2026",
+    "trustedDeviceIds": [],
+    "memberPassToken": "07a88fd71382c57398a11ee6",
+    "enrolledAt": "2026-12-14T15:02:09.021Z"
+  },
+  {
+    "id": "ENR-SEED-08",
+    "rollNumber": "22491A0508",
+    "fullName": "Ananya Teja",
+    "phone": "9849011008",
+    "role": "student",
+    "department": "CIVIL",
+    "batchOrDesignation": "2027",
+    "trustedDeviceIds": [],
+    "memberPassToken": "c8a9622b598bbe5f5653967e",
+    "enrolledAt": "2026-12-14T15:02:09.021Z"
+  },
+  {
+    "id": "ENR-SEED-09",
+    "rollNumber": "22491A0509",
+    "fullName": "Vikram Aditya",
+    "phone": "9849011009",
+    "role": "student",
+    "department": "IT",
+    "batchOrDesignation": "2026",
+    "trustedDeviceIds": [],
+    "memberPassToken": "662989515933252e352210d9",
+    "enrolledAt": "2026-12-14T15:02:09.021Z"
+  },
+  {
+    "id": "ENR-SEED-10",
+    "rollNumber": "22491A0510",
+    "fullName": "Harika Devi",
+    "phone": "9849011010",
+    "role": "student",
+    "department": "CSM",
+    "batchOrDesignation": "2027",
+    "trustedDeviceIds": [],
+    "memberPassToken": "e2d9ee76e096df8362d647e6",
+    "enrolledAt": "2026-12-14T15:02:09.021Z"
+  }
+]
